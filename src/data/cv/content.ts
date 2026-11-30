@@ -120,7 +120,7 @@ const contentEn: CvContent = {
   skillGroups: [
     {
       label: 'Mobile',
-      skills: ['Flutter', 'Dart', 'BLoC', 'Riverpod', 'Micro-Apps', 'App Shell', 'React Native'],
+      skills: ['Flutter', 'Dart', 'BLoC', 'Riverpod', 'Micro-Apps', 'App Shell', 'React'],
     },
     {
       label: 'Backend',
@@ -155,7 +155,7 @@ const contentEn: CvContent = {
         'Established a predictable 15-day Release Train with automated Codemagic CD pipelines to Apple App Store, Google Play, and Huawei AppGallery.',
         'Hardened fintech security by integrating RASP for real-time jailbreak/root detection, enterprise secure WebView, and CI SAST gates (SonarQube & Checkmarx).',
         'Served as an SDLC champion for Spec-Driven Development (SDD): drove adoption of the methodology across several teams, paired with Cursor and GitHub Copilot agents to accelerate architectural refactoring and code-review consistency (Hackathon Champion; promoted from Tech Lead to Mobile Expert).',
-        'uGO project (4 months): React Native SPA and two micro-frontends via Module Federation; Playwright screenshot tests and a Storybook design-system catalog.',
+        'uGO project (4 months): React SPA and two micro-frontends via Module Federation; Playwright screenshot tests and a Storybook design-system catalog.',
       ],
       technologies:
         'Flutter · Dart · BLoC · Riverpod · Micro-Apps · Spec-Driven Development (SDD) · Codemagic · GitHub Actions · Fastify · RASP · New Relic · Instabug',
@@ -291,7 +291,7 @@ const contentEs: CvContent = {
   skillGroups: [
     {
       label: 'Mobile',
-      skills: ['Flutter', 'Dart', 'BLoC', 'Riverpod', 'Micro-Apps', 'App Shell', 'React Native'],
+      skills: ['Flutter', 'Dart', 'BLoC', 'Riverpod', 'Micro-Apps', 'App Shell', 'React'],
     },
     {
       label: 'Backend',
@@ -326,7 +326,7 @@ const contentEs: CvContent = {
         'Establecí un Release Train predecible de 15 días con pipelines CD automatizados en Codemagic hacia Apple App Store, Google Play y Huawei AppGallery.',
         'Endurecí la seguridad fintech integrando RASP para detección en tiempo real de jailbreak/root, WebView seguro empresarial y gates SAST en CI (SonarQube y Checkmarx).',
         'Participé como champion de la metodología SDLC con Spec-Driven Development (SDD): impulsé su adopción en varios equipos, junto a agentes de IA en Cursor y GitHub Copilot, para acelerar el refactoring arquitectónico y la consistencia en code reviews (Hackathon Champion; promoción de Tech Lead a Experto Mobile).',
-        'Proyecto uGO (4 meses): SPA en React Native y dos micro-frontends con Module Federation; tests visuales con Playwright y catálogo Storybook.',
+        'Proyecto uGO (4 meses): SPA en React y dos micro-frontends con Module Federation; tests visuales con Playwright y catálogo Storybook.',
       ],
       technologies:
         'Flutter · Dart · BLoC · Riverpod · Micro-Apps · Spec-Driven Development (SDD) · Codemagic · GitHub Actions · Fastify · RASP · New Relic · Instabug',
