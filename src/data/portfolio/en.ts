@@ -625,6 +625,18 @@ export const PROJECTS: ProjectItem[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'flutter-futures-and-the-event-loop',
+    title: 'What Runs Next? Futures, Microtasks, and the Flutter Event Loop',
+    excerpt: 'Follow one tap through Dart’s event loop to see why a spinner freezes right after an await. Learn when microtasks run, which Future API fits each job, and when parsing belongs on another isolate.',
+    date: 'Nov 30, 2026',
+    readTime: '7 min read',
+    category: 'Flutter',
+    tags: ['Flutter', 'Dart', 'Async'],
+    author: 'Eugenio Tesio',
+    filename: 'flutter-futures-and-the-event-loop.md',
+    format: 'markdown'
+  },
+  {
     slug: 'flutter-design-patterns',
     title: 'Four Flutter Design Patterns Behind One Transaction Feed',
     excerpt: 'Follow a coffee charge from a legacy ledger to a Flutter widget. See how Adapter, Repository, Strategy, and Observer keep a transaction feed useful when a refresh goes offline.',
