@@ -29,6 +29,9 @@ const markdownRehypePlugins: PluggableList = [
 ];
 
 const markdownComponents: Components = {
+  img({ node: _node, ...props }) {
+    return <img loading="lazy" decoding="async" {...props} />;
+  },
   code({ className, children, ...props }) {
     const source = String(children).replace(/\n$/, '');
     const hasLanguage = typeof className === 'string' && /\blanguage-/.test(className);

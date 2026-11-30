@@ -625,6 +625,18 @@ export const PROJECTS: ProjectItem[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'flutter-futures-and-the-event-loop',
+    title: '¿Qué se ejecuta después? Futures, microtareas y el bucle de eventos de Flutter',
+    excerpt: 'Seguí un toque por el bucle de eventos de Dart para entender por qué un spinner se congela justo después de un await. Descubrí cuándo corren las microtareas, qué API de Future conviene en cada caso y cuándo parsear en otro isolate.',
+    date: '30 nov 2026',
+    readTime: '7 min de lectura',
+    category: 'Flutter',
+    tags: ['Flutter', 'Dart', 'Asincronía'],
+    author: 'Eugenio Tesio',
+    filename: 'flutter-futures-and-the-event-loop.md',
+    format: 'markdown'
+  },
+  {
     slug: 'flutter-design-patterns',
     title: 'Cuatro patrones de diseño en Flutter para un historial de movimientos',
     excerpt: 'Seguí el recorrido de un café desde el sistema del banco hasta un widget de Flutter. Cuatro patrones permiten consultar y ordenar los movimientos incluso dentro de un túnel.',
