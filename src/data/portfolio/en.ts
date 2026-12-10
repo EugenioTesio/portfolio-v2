@@ -625,6 +625,18 @@ export const PROJECTS: ProjectItem[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'react-pattern-ai-agents',
+    title: 'ReAct: The Simple Design Pattern Behind AI Agents',
+    excerpt: 'What makes an AI agent different from a single LLM call? Follow the Reason, Act, Observe loop from the classic ReAct prompt to a coding agent fixing a Flutter test, and see the safeguards production agents need.',
+    date: 'Dec 10, 2026',
+    readTime: '7 min read',
+    category: 'AI Engineering',
+    tags: ['AI', 'Agents', 'ReAct', 'Architecture'],
+    author: 'Eugenio Tesio',
+    filename: 'react-pattern-ai-agents.md',
+    format: 'markdown'
+  },
+  {
     slug: 'flutter-futures-and-the-event-loop',
     title: 'What Runs Next? Futures, Microtasks, and the Flutter Event Loop',
     excerpt: 'Follow one tap through Dart’s event loop to see why a spinner freezes right after an await. Learn when microtasks run, which Future API fits each job, and when parsing belongs on another isolate.',
