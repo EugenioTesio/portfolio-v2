@@ -625,6 +625,18 @@ export const PROJECTS: ProjectItem[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'react-pattern-ai-agents',
+    title: 'ReAct: el patrón de diseño simple detrás de los agentes de IA',
+    excerpt: '¿Qué diferencia a un agente de IA de una sola llamada a un LLM? Seguí el ciclo Razonar, Actuar, Observar desde el clásico prompt ReAct hasta un agente que arregla un test de Flutter, y conocé las salvaguardas que necesita un agente en producción.',
+    date: '10 dic 2026',
+    readTime: '7 min de lectura',
+    category: 'Ingeniería de IA',
+    tags: ['IA', 'Agentes', 'ReAct', 'Arquitectura'],
+    author: 'Eugenio Tesio',
+    filename: 'react-pattern-ai-agents.md',
+    format: 'markdown'
+  },
+  {
     slug: 'flutter-futures-and-the-event-loop',
     title: '¿Qué se ejecuta después? Futures, microtareas y el bucle de eventos de Flutter',
     excerpt: 'Seguí un toque por el bucle de eventos de Dart para entender por qué un spinner se congela justo después de un await. Descubrí cuándo corren las microtareas, qué API de Future conviene en cada caso y cuándo parsear en otro isolate.',
